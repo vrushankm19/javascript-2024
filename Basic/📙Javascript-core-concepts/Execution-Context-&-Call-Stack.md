@@ -116,6 +116,8 @@ uska execution context destroy ho jata hai.
 > **Call Stack ek data structure hai jo track karta hai
 > kaunsa function abhi execute ho raha hai**
 
+![JavaScript Runtime Environment and Call Stack](../../src/Call%20Stack.webp)
+
 👉 Call Stack **LIFO rule** follow karta hai
 (**Last In, First Out**)
 
@@ -214,4 +216,8 @@ aur stack kabhi empty nahi ho raha
 > Execution Context JavaScript ka environment hota hai jisme code run hota hai.
 > Call Stack ek stack hai jo execution contexts ka order maintain karta hai
 > aur LIFO principle follow karta hai.
+
+## 🧠 One-Line English Summary
+
+> An execution context is the place where JavaScript code runs. There are two main types: global and function. First, JavaScript sets up memory for variables and functions (this is hoisting). Then, it runs the code line by line. It also uses the scope chain to find where a variable's value comes from.
 
