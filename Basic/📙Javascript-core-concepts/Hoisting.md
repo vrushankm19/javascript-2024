@@ -2,6 +2,8 @@
 
 **Hoisting** JavaScript ka ek behavior hai jisme **code execute hone se pehle variables aur functions ki declarations ko memory me allocate kar diya jata hai**.
 
+![JavaScript Hoisting](../../src/Hoisting.webp)
+
 👉 Matlab: JavaScript pehle **declaration dekhta hai**, phir code run karta hai.
 
 ---
