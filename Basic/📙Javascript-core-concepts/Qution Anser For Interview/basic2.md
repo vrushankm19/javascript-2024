@@ -891,3 +891,34 @@ function bubbleSort(arr) {
 
 console.log(bubbleSort([5, 2, 9, 1, 100])); // [1, 2, 5, 9]
 ```
+
+``` javascript
+
+
+const employees = [
+    { id: 1, name: "Rahul", age: 22, salary: 25000, department: "IT" },
+    { id: 2, name: "Amit", age: 28, salary: 45000, department: "HR" },
+    { id: 3, name: "Priya", age: 25, salary: 55000, department: "IT" },
+    { id: 4, name: "Neha", age: 30, salary: 65000, department: "Finance" },
+    { id: 5, name: "Raj", age: 24, salary: 35000, department: "IT" },
+    { id: 6, name: "Simran", age: 27, salary: 50000, department: "HR" }
+];
+
+// Group employees by department using reduce()
+
+const groupedEmployees = employees.reduce((acc, emp) => {
+
+    if (!acc[emp.department]) {
+        acc[emp.department] = [];
+    }
+
+    acc[emp.department].push(emp.name);
+
+    return acc;
+
+}, {});
+
+console.log(groupedEmployees);
+
+// Output: { IT: ['Rahul', 'Priya', 'Raj'], HR: ['Amit', 'Simran'], Finance: ['Neha'] }
+```
