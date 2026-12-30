@@ -1,4 +1,28 @@
-## 📌 1. Array Operations
+# JavaScript Interview Problem Set
+
+> **Practice file:** Stage 3 - direct interview problems organized by category.
+> Pehle array problems, phir objects, functions, aur strings solve karein.
+
+## Practice roadmap
+
+| Order | Category | Important methods |
+|---:|---|---|
+| 1 | Array operations | loops, nested loops, `filter()`, `find()`, `reduce()`, `Math.max()`, `Math.min()` |
+| 2 | Object operations | object loop, key/value lookup |
+| 3 | Function operations | nested functions, closures, recursion, `Math.random()` |
+| 4 | String operations | loop, `split()`, `reverse()`, `join()`, `reduce()` |
+| 5 | Missing number | `includes()`, `Set`, `has()` |
+
+## Reading a solution
+
+1. Input aur expected result identify karein.
+2. Use hui loop/method understand karein.
+3. Small input ke saath console output predict karein.
+4. Ek alternate approach implement karein.
+
+---
+
+## 1. Array Operations
 
 ## 1.1 Find Pairs That Sum to a Target
 ```javascript

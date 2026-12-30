@@ -1,10 +1,39 @@
-# JavaScript Basic Practice Programs 📚 (Exact Original Codes - No Line Removed)
+# JavaScript Beginner Practice
 
-नीचे तुम्हारे **बिल्कुल original codes** हैं, **एक भी line remove नहीं की गई**।  
-बस formatting को बेहतर बनाया है (indentation, spacing, code blocks) ताकि पढ़ने और copy करने में आसानी हो।  
-सारे comments, duplicate attempts, सब कुछ वैसा का वैसा रखा है।
+> **Practice file:** Stage 1 - basic syntax, arrays, strings, loops, conditions, and built-in methods.
+> Start here, run every example, change the input, and predict the output before checking it.
 
-## 🔹 Basic JavaScript Practice Programs (Simple → Useful)
+## Study format
+
+Har example ke liye teen cheezein note karein:
+
+- **Problem:** code kya solve karta hai
+- **Methods:** kaunse JavaScript method ya loop ka use hua hai
+- **Output:** console par kya result aayega
+
+## Practice order
+
+| # | Topic | Methods / concepts |
+|---:|---|---|
+| 1 | Maximum and minimum | `Math.max()`, `Math.min()`, spread operator, loop |
+| 2 | Sum and average | `reduce()`, `length` |
+| 3 | Even and odd values | `%`, `filter()` |
+| 4 | Duplicate values | `Set`, `indexOf()`, `filter()` |
+| 5 | Sorting | `sort()`, comparator |
+| 6 | Factorial and prime | loop, condition, `Math.sqrt()` |
+| 7 | String reverse and palindrome | `split()`, `reverse()`, `join()`, loop |
+| 8 | Vowels and word count | `includes()`, `split()`, `length` |
+| 9 | Array methods | `map()`, `filter()`, `find()`, `includes()` |
+| 10 | Missing and second-largest values | loop, formula, `Set`, `sort()` |
+
+## Example rule
+
+- First **input** padho.
+- Code ko `node` ya browser console me run karo.
+- Khud se **output** likho.
+- Code ke comments aur alternate approaches bhi compare karo.
+
+---
 
 ### 1️⃣ Array में **Maximum value** निकालना
 
@@ -111,7 +140,7 @@ console.log(newFun(a));
 // 👉 methods: Math.max(), spread operator
 
 let newFun = (ele) => {
-  let ans = Math.max(...ele);
+  let ans = Math.min(...ele);
   return ans
 }
 
@@ -197,7 +226,7 @@ console.log(newFun(data))
 // ### 6️⃣ Array में से **duplicate values हटाना**
 
 let newFun = (data) => {
-  return data.filter((ele,inx,arr) => ar.indexOf(el) == ix);
+  return data.filter((ele, index, arr) => arr.indexOf(ele) === index);
 }
 
 let a = [1,2,3,4,5,6,2,3];
@@ -221,8 +250,9 @@ console.log(newFun(a));
 // ### 7️⃣ Array को **ascending / descending** order में sort करना
 
 let newFun = (data) => {
-  return data.sort((a,b) => a - b);
-  return data.sort((a,b) => b - a);
+  const ascending = [...data].sort((a, b) => a - b);
+  const descending = [...data].sort((a, b) => b - a);
+  return { ascending, descending };
 } 
 
 let a = [1,6,3,4,2,9,8];
@@ -268,7 +298,7 @@ function isPrime(num) {
   if(num <= 1) return false;
   
   for (let i = 2; i < Math.sqrt(num); i++) {
-    if(num % 2 === 0){
+    if(num % i === 0){
       return false
     }
   }

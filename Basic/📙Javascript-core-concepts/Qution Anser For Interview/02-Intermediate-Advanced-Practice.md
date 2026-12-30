@@ -1,4 +1,25 @@
-# 🚀 JavaScript Practice Programs – Next Level
+# JavaScript Intermediate and Advanced Practice
+
+> **Practice file:** Stage 2 - array transformations, string logic, objects, recursion, real-world problems, and method combinations.
+> Is stage ko tab start karein jab Beginner Practice ke 20 examples comfortable ho jaayein.
+
+## Study format
+
+- **Problem:** input se expected result samjhein.
+- **Method:** loop, recursion, `reduce()`, `filter()`, `map()`, object methods, ya string methods me se kya use hua.
+- **Output:** code ke result comment ko manually verify karein.
+
+## Practice order
+
+| Order | Topic |
+|---:|---|
+| 1-8 | Array logic: frequency, rotation, common values, unique/duplicate, chunks, false values, min/max, flatten |
+| 9-15 | String logic: repeated character, special characters, title case, frequency, longest word, spaces, toggle case |
+| 16-20 | Number logic: Armstrong, Fibonacci, palindrome, digit sum, power |
+| 21-24 | Advanced methods: method chaining, `every()`, `some()`, `flatMap()`, object sorting |
+| 25-28 | Objects: highest key, object conversion, deep clone, equality |
+| 29-33 | Interview logic: anagram, duplicate words, vowels/consonants, first non-repeating character, patterns |
+| 34-37 | Real-world: cart total, grading, password strength, email validation |
 
 ## 🔹 Array Logic (Intermediate)
 
@@ -236,8 +257,7 @@ let newFun = (data, length) => {
   let ans = [];
   for (let i = 0; i < data.length; i += length) {
     let temp = [];
-    console.log(i, i + size);
-    for (let j = i;j < i + size && j < data.length; j++) {
+    for (let j = i; j < i + length && j < data.length; j++) {
       temp.push(data[j]);
       
     }
@@ -395,7 +415,9 @@ console.log(newFun(a, " "))
 // 👉 `HeLLo → hEllO`
 
 function newFun(data) {
-  return data.split("").map(ele => ele === ele.toUpperCase() ? ele.toLowerCase() : 0 || ele === ele.toLowerCase() ? ele.toUpperCase(): 0).join("")
+  return data.split("").map(char =>
+    char === char.toUpperCase() ? char.toLowerCase() : char.toUpperCase()
+  ).join("");
 }
 
 console.log(newFun("kuPi"));
@@ -403,7 +425,7 @@ console.log(newFun("kuPi"));
 // Output: KUpI
 ```
 
-``` javascript
+```javascript
 
 // function newFun(...ele){
 //   if(!ele.some(ele => ele < 35)){
@@ -452,7 +474,7 @@ console.log(newFun(100,90,55,35));
 // Output: A
 ```
 
-``` JavaScript
+```javascript
 
 function newFun(data) {
   let current = "";
@@ -479,7 +501,7 @@ console.log(newFun(a)); // Output: "bscdea"
 
 ```
 
-``` JavaScript
+```javascript
 function newFun(data,fd,cz) {
   return data.map(ele => ele === fd ? ele = cz : ele);
 }
@@ -495,7 +517,7 @@ console.log(addFun(a,5,10))
 // Output: [1, 2, 3, 4, 5, 10, 6, 7]
 ```
 
-``` JavaScript
+```javascript
 // Find index of element and remove next element
 
 function addFun(data,fd,cz) {
@@ -510,7 +532,7 @@ console.log(addFun(a,7,10)) // find
 // Output: [1, 2, 3, 4, 5, 6]
 ```
 
-``` JavaScript
+```javascript
 
 // Object in add, remove, update
 
@@ -562,7 +584,7 @@ console.log(detFun(a,"Kp"))
 
 ```
 
-``` javascript
+```javascript
 
 // ### 1️⃣6️⃣ **Armstrong number**
 // 153 => 1*1*1 + 5*5*5 + 3*3*3 = 153 (True) : False
@@ -596,7 +618,7 @@ console.log(newFun(a))
 // Output: Your Value is Armstron Num: 153
 ```
 
-``` javascript
+```javascript
 
 // ### 1️⃣6️⃣ **Armstrong number**
 // 153 => 1*1*1 + 5*5*5 + 3*3*3 = 153 (True) : False
@@ -619,7 +641,7 @@ console.log(newFun(a))
 // Output: Your Value is Armstron Num: 153
 ```
 
-``` javascript
+```javascript
 function fibonacci(n) {
   let a = 0, b = 1;
 
@@ -628,13 +650,14 @@ function fibonacci(n) {
     a = b;
     b = next;
   }
+  return a;
 }
 
-fibonacci(10);
+console.log(fibonacci(10));
 // Output: 55
 ```
 
-``` javascript
+```javascript
 // ### 1️⃣7️⃣ **Fibonacci series**
 function newFun(data) {
   let arr = [];
@@ -652,7 +675,7 @@ console.log(newFun(10));
 // Output: [0, 1, 1, 2, 3, 5, 8, 13, 21, 34]
 ```
 
-``` javascript
+```javascript
 // Sum of digits
 
 function newFun(num){
@@ -663,7 +686,7 @@ console.log(newFun(1234))
 // Output: 10
 ```
 
-``` javascript
+```javascript
 // ### 2️⃣5️⃣ Object में से **key with highest value**
 function newFun(dt){
   let ans = 0;
@@ -689,7 +712,7 @@ console.log(newFun(data));
 // Output: [67, 'd']
 ```
 
-``` javascript
+```javascript
 // ### 2️⃣5️⃣ Object में से **key with highest value**
 function newFun(data){
   
@@ -710,7 +733,7 @@ console.log(newFun(data));
 // Output: 'd'
 ```
 
-``` javascript
+```javascript
 function newFun(data){
   let ans = {};
   for(let i of data){
@@ -748,7 +771,7 @@ console.log(newFun(str))
 // Output: ['a', 2]
 ```
 
-``` javascript
+```javascript
 function newFun(data){
   let value = String(data).split("");
   let ansIn = value.length;
@@ -760,7 +783,7 @@ console.log(newFun(str));
 // Output: 1234321
 ```
 
-``` javascript
+```javascript
 // ### 2️⃣0️⃣ **Power of a number**
 function newFun(a,b){
   if(b === 0) return 1;
@@ -778,7 +801,7 @@ console.log(newFun(2 ,-2));
 // Output: 0.25
 ```
 
-``` javascript
+```javascript
 
 
 function newFun(ele){
@@ -817,7 +840,7 @@ console.log(newFun(names))
 // Output: ['Abhishek', 'Anil', 'Ganesh', 'Mahesh', 'Sekhar']
 ```
 
-``` javascript
+```javascript
 function newFun(obj1,obj2){
   // return JSON.stringify(obj1) === JSON.stringify(obj2);
   const key1 = Object.keys(obj1);
@@ -839,7 +862,7 @@ console.log(newFun(obj1,obj2))
 // Output: true
 ```
 
-``` javascript
+```javascript
 
 // ### 2️⃣7️⃣ **Deep clone** object
 function newFun(obj1){
@@ -866,17 +889,17 @@ console.log(newFun(obj1))
 // Output: [{ name: 'Rahul', age: 20, address: { pin: 9987 } }, { name: 'Rahul', age: 20, address: { pin: 123 } }]
 ```
 
-``` javascript
+```javascript
 // Flat Array using flatMap method
 function newFun(ele) {
   return ele.flatMap(e => Array.isArray(e) ? newFun(e) : e);
 }
 
-console.log(newFun([1, 2, [3, [4, 5, [6, [7]]]]])); 
+console.log(newFun([1, 2, [3, [4, 5, [6, [7]]]]]));
 // Output: [1, 2, 3, 4, 5, 6, 7]
 ```
 
-``` javascript
+```javascript
 // sort arry without sort method
 function bubbleSort(arr) {
   for (let i = 0; i < arr.length; i++) {
@@ -892,7 +915,7 @@ function bubbleSort(arr) {
 console.log(bubbleSort([5, 2, 9, 1, 100])); // [1, 2, 5, 9]
 ```
 
-``` javascript
+```javascript
 
 
 const employees = [
